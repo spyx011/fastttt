@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dq1v3cjlqk15a"]
+
+[ext_resource type="PackedScene" uid="uid://bgangahpeawqo" path="res://assets/gr sport/toyota_gr_supra_gt_gt300.glb" id="1_byouw"]
+[ext_resource type="PackedScene" uid="uid://dp5u7bmiybug6" path="res://assets/chain/Chain 2.fbx" id="2_2m7h5"]
+
+[node name="gr" type="Node3D" unique_id=1398094405]
+
+[node name="Sketchfab_Scene" parent="." unique_id=1701950296 instance=ExtResource("1_byouw")]
+transform = Transform3D(1, 0, 0, 0, 0.92640924, -0.37651813, 0, 0.37651813, 0.92640924, 0, 0, 0)
+
+[node name="Chain 2" parent="." unique_id=1334305401 instance=ExtResource("2_2m7h5")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -0.69648314, 3.460599, -1.2943335)
+
+[node name="Chain 3" parent="." unique_id=428101394 instance=ExtResource("2_2m7h5")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.897727, 3.460599, -1.2943335)
+
+[node name="Chain 4" parent="." unique_id=1311552361 instance=ExtResource("2_2m7h5")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.6801467, 1.3606644, 1.8533759)
+
+[node name="Chain 5" parent="." unique_id=672077714 instance=ExtResource("2_2m7h5")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -0.7098912, 1.3606644, 1.8533759)
+
+[editable path="Chain 2"]
