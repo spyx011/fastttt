@@ -14,3 +14,4 @@ make it less with the next update
 i have sounds and i not used them in the version but yea you can go through them
 
 live link:https://wnxvra.itch.io/fastttt 
+
