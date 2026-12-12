@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://be36iricl4pvb"
+path="res://.godot/imported/Crash_plane_brothel.obj-a7b9dfee4f2d29b9dcae4cd0bdc2e9f7.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Crash_plane_brothel.obj-a7b9dfee4f2d29b9dcae4cd0bdc2e9f7.mesh"]
+
+source_file="res://assets/Plane Crash sketchfab 200k/Crash_plane_brothel.obj"
+dest_files=["res://.godot/imported/Crash_plane_brothel.obj-a7b9dfee4f2d29b9dcae4cd0bdc2e9f7.mesh", "res://.godot/imported/Crash_plane_brothel.obj-a7b9dfee4f2d29b9dcae4cd0bdc2e9f7.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
