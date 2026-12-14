@@ -1,8 +1,12 @@
 # fastttt
 it's a game where you as a rat tho came from a movie called The Rat Catcher and where you as good as you go
-and this game as many many things like a huge duck and a big rail box like a old one and the car yea you heard 
-it right a CAR 
-<img width="539" height="322" alt="Screenshot 2026-12-10 220641" src="https://github.com/user-attachments/assets/622bc263-7a91-42a3-b301-7f816c9dd0e5" />
+and this game as many many things like a huge duck and a big rail box like a old one 
+
+and while i am making this game i got a big problems like i used TERRAIN3D and it wont have a web things like we cant play it in the web so i thought of rebuilding it but it will take days so i made a mesh and add all the terrain3D thing's to it and add some textures then boom it worked
+
+and yea to play it use WSAD keys to move and F to off I to play
+
+to set it up open the link and hit play (https://wnxvra.itch.io/fastttt )
 
 the game is still in beta only but i want to show so i did and yea 
 right now you guy's can only play when you download it cause my game stands like .pck file is 2gb and i will 
