@@ -5,6 +5,9 @@ and this game as many many things like a huge duck and a big rail box like a old
 and while i am making this game i got a big problems like i used TERRAIN3D and it wont have a web things like we cant play it in the web so i thought of rebuilding it but it will take days so i made a mesh and add all the terrain3D thing's to it and add some textures then boom it worked
 
 and yea to play it use WSAD keys to move and F to off I to play
+# set up
+to edit it download it from itch.io and unzip it then you will get some files(the .pck is main) and open them 
+in godot which is free and you are good to go 
 
 to set it up open the link and hit play (https://wnxvra.itch.io/fastttt )
 
